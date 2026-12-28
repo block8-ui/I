@@ -20,7 +20,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${headingFont.variable} ${bodyFont.variable} antialiased`}
+      <body className="bg-white text-slate-900 font-serif">
     >
       <body className="bg-white text-slate-900 font-sans">
         {children}
