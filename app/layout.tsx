@@ -1,3 +1,4 @@
+import "./globals.css";
 import { Merriweather, Source_Sans_3 } from "next/font/google";
 
 const headingFont = Merriweather({
