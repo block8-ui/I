@@ -14,7 +14,7 @@ html {
 body {
   background: #03060b;
   color: #fff;
-  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-family: var(--font-heading), Georgia, serif;
   -webkit-font-smoothing: antialiased;
 }
 
