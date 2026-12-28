@@ -1,34 +1,30 @@
-import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
-import "./globals.css";
+import { Merriweather, Source_Sans_3 } from "next/font/google";
 
-const sansFont = Inter({
-  variable: "--font-geist-sans",
+const headingFont = Merriweather({
   subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-heading",
 });
 
-const monoFont = JetBrains_Mono({
-  variable: "--font-mono",
+const bodyFont = Source_Sans_3({
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-body",
 });
-
-export const metadata: Metadata = {
-  title: { default: "NeuralCore — AI learning portal", template: "%s · NeuralCore" },
-  description:
-    "An interactive 3D AI learning portal for high school students: how AI works, how to use AI tools well, and how to use them ethically.",
-};
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html
       lang="en"
-      className={`${sansFont.variable} ${monoFont.variable} antialiased`}
+      className={`${headingFont.variable} ${bodyFont.variable} antialiased`}
     >
-      body className="font-sans">{children}</body>
+      <body className="bg-white text-slate-900 font-sans">
+        {children}
+      </body>
     </html>
   );
 }
